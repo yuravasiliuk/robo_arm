@@ -1,0 +1,183 @@
+<?xml version="1.0"?>
+<!-- Exported by SolidCraft; units: m, kg, rad -->
+<robot name="robotic_arm_v1">
+  <link name="base_link">
+  </link>
+  <link name="Base">
+    <inertial>
+      <origin xyz="2.58812647139237e-7 3.1624824001980465e-7 0.027499912799238507" rpy="0 0 0"/>
+      <mass value="0.6740596966454123"/>
+      <inertia ixx="6.795221306659328e-4" ixy="-7.770054763632446e-9" ixz="-5.295811165062702e-10" iyy="6.795243719204546e-4" iyz="6.873498948690585e-10" izz="0.0010192118657455444"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="robotic_arm_v1-Base.stl"/></geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="robotic_arm_v1-Base.stl"/></geometry>
+    </collision>
+  </link>
+  <link name="Turret">
+    <inertial>
+      <origin xyz="-0.0056126919711488215 1.200721834735911e-5 0.10103924632080231" rpy="0 0 0"/>
+      <mass value="1.3568290878609346"/>
+      <inertia ixx="0.00456683281885747" ixy="-9.100816180376108e-8" ixz="1.2100992039350547e-5" iyy="0.004021449492118196" iyz="1.3138509025965e-6" izz="0.002139064921247471"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.05500000000000001" rpy="0 0 -1.5707963267948966"/>
+      <geometry><mesh filename="robotic_arm_v1-Turret.stl"/></geometry>
+      <material name="Turret_color"><color rgba="0.9098039269447327 0.8941176533699036 0.8549019694328308 1"/></material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.05500000000000001" rpy="0 0 -1.5707963267948966"/>
+      <geometry><mesh filename="robotic_arm_v1-Turret.stl"/></geometry>
+    </collision>
+  </link>
+  <link name="Upper_arm">
+    <inertial>
+      <origin xyz="-1.1803222316269107e-5 -0.3467989706792135 -0.09188204923465466" rpy="0 0 0"/>
+      <mass value="1.6490547394485682"/>
+      <inertia ixx="0.04920600648698928" ixy="-6.692038507866845e-7" ixz="-5.6582942931767e-7" iyy="0.002106125678012538" iyz="-8.523032457728489e-4" izz="0.04981259433867063"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.18 0 -0.029500000000000002" rpy="-1.5707963267948966 0 -1.5707963267948966"/>
+      <geometry><mesh filename="robotic_arm_v1-Upper_arm.stl"/></geometry>
+      <material name="Upper_arm_color"><color rgba="0.9098039269447327 0.8941176533699036 0.8549019694328308 1"/></material>
+    </visual>
+    <collision>
+      <origin xyz="-0.18 0 -0.029500000000000002" rpy="-1.5707963267948966 0 -1.5707963267948966"/>
+      <geometry><mesh filename="robotic_arm_v1-Upper_arm.stl"/></geometry>
+    </collision>
+  </link>
+  <link name="Forearm">
+    <inertial>
+      <origin xyz="-6.390480477046966e-8 -0.17328430614281837 0.022898271931964857" rpy="0 0 0"/>
+      <mass value="0.5829573855645518"/>
+      <inertia ixx="0.01984396186143933" ixy="-6.5493022552161935e-9" ixz="3.4816911864896457e-10" iyy="3.3670565830452664e-4" iyz="5.059536740148284e-4" izz="0.01993092960870741"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.18 0.45 0.021" rpy="-1.5707963267948966 0 -1.5707963267948966"/>
+      <geometry><mesh filename="robotic_arm_v1-Forearm.stl"/></geometry>
+      <material name="Forearm_color"><color rgba="0.9098039269447327 0.8941176533699036 0.8549019694328308 1"/></material>
+    </visual>
+    <collision>
+      <origin xyz="-0.18 0.45 0.021" rpy="-1.5707963267948966 0 -1.5707963267948966"/>
+      <geometry><mesh filename="robotic_arm_v1-Forearm.stl"/></geometry>
+    </collision>
+  </link>
+  <link name="Wrist">
+    <inertial>
+      <origin xyz="-1.812052742670798e-8 -0.043173781286146296 -0.04437324661210801" rpy="0 0 0"/>
+      <mass value="0.24133094093567642"/>
+      <inertia ixx="2.2202339667589868e-4" ixy="-7.635135716771664e-11" ixz="-9.29709656109867e-11" iyy="1.2458693901255794e-4" iyz="4.444727466407084e-5" izz="1.7480085054528825e-4"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.18 0.85 -0.07700000000000001" rpy="-1.5707963267948966 0 -1.5707963267948966"/>
+      <geometry><mesh filename="robotic_arm_v1-Wrist.stl"/></geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.18 0.85 -0.07700000000000001" rpy="-1.5707963267948966 0 -1.5707963267948966"/>
+      <geometry><mesh filename="robotic_arm_v1-Wrist.stl"/></geometry>
+    </collision>
+  </link>
+  <link name="Gripper">
+    <inertial>
+      <origin xyz="4.903653962453861e-8 4.870736804886224e-9 0.01911417014982152" rpy="0 0 0"/>
+      <mass value="0.1763006799758448"/>
+      <inertia ixx="2.037203489147197e-4" ixy="1.7016369434401603e-11" ixz="-1.8056790244746137e-11" iyy="3.46986904672005e-5" iyz="-3.3513405425517556e-11" izz="2.141432548697871e-4"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.18 -0.0495 -0.9220000000000002" rpy="0 -1.5707963267948966 -3.141592653589793"/>
+      <geometry><mesh filename="robotic_arm_v1-Gripper.stl"/></geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.18 -0.0495 -0.9220000000000002" rpy="0 -1.5707963267948966 -3.141592653589793"/>
+      <geometry><mesh filename="robotic_arm_v1-Gripper.stl"/></geometry>
+    </collision>
+  </link>
+  <link name="Finger_R">
+    <inertial>
+      <origin xyz="1.3823841093217231e-9 -0.027219083483139728 -0.005000000055103246" rpy="0 0 0"/>
+      <mass value="0.023749690592193635"/>
+      <inertia ixx="1.0992098576562942e-5" ixy="-9.168087012559456e-13" ixz="-3.2167366154353085e-14" iyy="1.281013715261092e-6" iyz="2.3557041927632058e-14" izz="1.1877284387758173e-5"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.18 0.9450000000000001 -0.0055" rpy="1.5707963267948966 0 -1.5707963267948966"/>
+      <geometry><mesh filename="robotic_arm_v1-Finger_R.stl"/></geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.18 0.9450000000000001 -0.0055" rpy="1.5707963267948966 0 -1.5707963267948966"/>
+      <geometry><mesh filename="robotic_arm_v1-Finger_R.stl"/></geometry>
+    </collision>
+  </link>
+  <link name="Finger_L">
+    <inertial>
+      <origin xyz="-1.3467478965312844e-9 -0.027219083147076665 -0.005000000020712373" rpy="0 0 0"/>
+      <mass value="0.02374969090711338"/>
+      <inertia ixx="1.0992098794241872e-5" ixy="8.959465073976305e-13" ixz="-2.7161005653027766e-14" iyy="1.2810137295460347e-6" iyz="2.4436059664738136e-14" izz="1.1877284604928271e-5"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.18 0.9450000000000001 -0.10450000000000001" rpy="-1.5707963267948966 0 -1.5707963267948966"/>
+      <geometry><mesh filename="robotic_arm_v1-Finger_L.stl"/></geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.18 0.9450000000000001 -0.10450000000000001" rpy="-1.5707963267948966 0 -1.5707963267948966"/>
+      <geometry><mesh filename="robotic_arm_v1-Finger_L.stl"/></geometry>
+    </collision>
+  </link>
+  <joint name="Base_fixed" type="fixed">
+    <parent link="base_link"/>
+    <child link="Base"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <joint name="J1_base_yaw" type="revolute">
+    <parent link="Base"/>
+    <child link="Turret"/>
+    <origin xyz="0 0 0.05500000000000001" rpy="0 0 1.5707963267948966"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-2.9670597283903604" upper="2.9670597283903604" effort="7.9" velocity="1.257"/>
+  </joint>
+  <joint name="J2_shoulder" type="revolute">
+    <parent link="Turret"/>
+    <child link="Upper_arm"/>
+    <origin xyz="-0.029500000000000002 0 0.125" rpy="0 -1.5707963267948966 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.1344640137963142" upper="3.490658503988659" effort="32.2" velocity="0.393"/>
+  </joint>
+  <joint name="J3_elbow" type="revolute">
+    <parent link="Upper_arm"/>
+    <child link="Forearm"/>
+    <origin xyz="0 -0.45 -0.0505" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-2.792526803190927" upper="2.792526803190927" effort="22.3" velocity="0.393"/>
+  </joint>
+  <joint name="J4_wrist_pitch" type="revolute">
+    <parent link="Forearm"/>
+    <child link="Wrist"/>
+    <origin xyz="0 -0.4 0.05550000000000001" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.9198621771937625" upper="1.9198621771937625" effort="4.9" velocity="1.257"/>
+  </joint>
+  <joint name="J5_wrist_roll" type="revolute">
+    <parent link="Wrist"/>
+    <child link="Gripper"/>
+    <origin xyz="0 -0.07200000000000012 -0.027500000000000014" rpy="1.5707963267948966 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-3.141592653589793" upper="3.141592653589793" effort="2.6" velocity="1.257"/>
+  </joint>
+  <joint name="Finger_R_slide" type="prismatic">
+    <parent link="Gripper"/>
+    <child link="Finger_R"/>
+    <origin xyz="0 -0.055 0.022999999999999885" rpy="-1.5707963267948966 0 3.141592653589793"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.04" upper="0" effort="20" velocity="0.02"/>
+  </joint>
+  <joint name="Finger_L_slide" type="prismatic">
+    <parent link="Gripper"/>
+    <child link="Finger_L"/>
+    <origin xyz="0 0.055000000000000014 0.022999999999999885" rpy="-1.5707963267948966 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.04" upper="0" effort="20" velocity="0.02"/>
+  </joint>
+</robot>
